@@ -66,6 +66,25 @@ Usage: hello <name>
 cargo test
 ```
 
+## Docker
+
+Build and run using Docker (no Rust installation required):
+
+```bash
+docker build -t cli-hello .
+docker run --rm cli-hello <name>
+```
+
+### Example
+
+```bash
+$ docker run --rm cli-hello Alice
+Hello Alice
+
+$ docker run --rm cli-hello "John Francis"
+Hello John Francis
+```
+
 ## Project structure
 
 ```
@@ -78,5 +97,6 @@ cargo test
 │       ├── rust-style/  # Coding style guide
 │       └── rust-analyzer-ssr/ # Structural search & replace
 ├── Cargo.toml           # Project manifest
-└── Cargo.lock           # Locked dependencies
+├── Cargo.lock           # Locked dependencies
+└── Dockerfile           # Multi-stage Docker build
 ```
