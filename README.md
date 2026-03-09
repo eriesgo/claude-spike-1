@@ -60,12 +60,23 @@ $ cargo run
 Usage: hello <name>
 ```
 
+## Test
+
+```bash
+cargo test
+```
+
 ## Project structure
 
 ```
 .
 ├── src/
-│   └── main.rs   # Entry point
-├── Cargo.toml    # Project manifest
-└── Cargo.lock    # Locked dependencies
+│   └── main.rs          # Entry point and unit tests
+├── .claude/
+│   └── skills/
+│       ├── rustdoc/     # Doc comment conventions (RFC 1574)
+│       ├── rust-style/  # Coding style guide
+│       └── rust-analyzer-ssr/ # Structural search & replace
+├── Cargo.toml           # Project manifest
+└── Cargo.lock           # Locked dependencies
 ```
