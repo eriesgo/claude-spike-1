@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "claude-spike-1"
+name = "cli-hello"
 version = "0.1.0"
