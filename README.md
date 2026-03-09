@@ -43,7 +43,7 @@ cargo run -- <name>
 Or run the compiled binary directly:
 
 ```bash
-./target/debug/claude-spike-1 <name>
+./target/debug/cli-hello <name>
 ```
 
 ### Example
