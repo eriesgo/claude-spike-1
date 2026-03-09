@@ -4,7 +4,29 @@ A simple CLI that greets a user by name.
 
 ## Requirements
 
-- [Rust](https://www.rust-lang.org/tools/install) (1.94+)
+- Rust 1.94+
+
+### Installing Rust
+
+If `cargo` is not found, install Rust via `rustup`:
+
+```bash
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+Then reload your shell (or run `source "$HOME/.cargo/env"`) so that `cargo` is on your PATH.
+
+For more options, see https://www.rust-lang.org/tools/install
+
+## Environment setup
+
+Before running any `cargo` commands, make sure the Rust toolchain is on your PATH:
+
+```bash
+source "$HOME/.cargo/env"
+```
+
+You can add this to your shell profile (`~/.bashrc`, `~/.zshrc`, etc.) to avoid running it every session.
 
 ## Build
 
